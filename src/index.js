@@ -1,1 +1,1 @@
-import render from './js/render.js';
+import './js/render.js';
