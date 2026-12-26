@@ -3,6 +3,7 @@ const HtmlWebPackPlugin = require("html-webpack-plugin");
 module.exports = {
     module: {
         rules: [
+            { test: /\.png$/i, type: 'asset/resource' },
             {
                 test: /\.(js|jsx)$/,
                 exclude: /node_modules/,
